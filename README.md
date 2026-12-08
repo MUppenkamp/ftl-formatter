@@ -1,4 +1,4 @@
-# 🧹 FTL Formatter (Workaround)
+# 🧹 FTL Formatter
 
 Fixes multiline attribute indentation in FreeMarker (`<@macro>`, `<#directive>`) and HTML tags in `.ftl` files, a gap IntelliJ’s formatter doesn’t cover. It is **not** a full FTL formatter.
 
